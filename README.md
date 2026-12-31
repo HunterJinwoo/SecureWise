@@ -1,20 +1,6 @@
-<<<<<<< HEAD
-# secure_wise
+**Secure Wise**
 
-A mobile security application.
+A mobile application created to gather and analyze open-source intelligence (OSINT), designed to assist
+security professionals.
+Built with Flutter for both front-end and back-end, and uses Firebase for data management.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# SecureWise
->>>>>>> 8213f9cbcfcecf3e76d95cf7844b610fdaadf9a6
